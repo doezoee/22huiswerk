@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head> 
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>huiswerk pagina 1</title>
+    <link
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"
+integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD"
+crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="../style/stylesheet22.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container-sm">
+    <a class="navbar-brand" href="#">DESI DEN BREEMS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="../index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="overmij.html">Over mij</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    </header>
+    <div class="container-sm">
+       <form method="post" action="send">
+  <fieldset class="mb-4">
+    <legend>Persoonlijke gegevens</legend>
+
+    <div class="mb-3">
+      <label for="naam" class="form-label">Uw naam</label>
+      <input type="text" class="form-control" id="naam" name="naam" placeholder="Jan Jansen">
+    </div>
+
+    <div class="mb-3">
+      <label for="email" class="form-label">Uw e-mailadres</label>
+      <input type="email" class="form-control" id="email" name="emailadres" placeholder="voorbeeld@mail.nl">
+    </div>
+
+    <div class="mb-3">
+      <label for="bericht" class="form-label">Schrijf hier uw boodschap</label>
+      <textarea class="form-control" id="bericht" name="berichtveld" maxlength="1000" rows="5"></textarea>
+    </div>
+
+    <button type="submit" class="verzend" name="Verzendknop">Verzend</button>
+  </fieldset>
+</form>
+
+    </div>
+
+    <footer>© Desi den Breems</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+F7HRp3j0R0s7XxD3j6e8v1hCAdJ7"
+        crossorigin="anonymous"></script>
+</body>
+</html>
